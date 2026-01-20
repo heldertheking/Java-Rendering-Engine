@@ -1,0 +1,13 @@
+app:
+  title: "3D Rendering Engine"
+  window:
+    height: 800
+    width: 1200
+  color:
+    background: "#1a1a1a"
+    foreground: "#ffffff"
+  settings:
+    fps: 60
+    point_size: 10
+    speed: 1
+    show_vertices: true
